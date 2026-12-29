@@ -1,82 +1,42 @@
-name: Update profile
+# Mauro De Cleen
 
-on:
-  schedule:
-    - cron: "17 5 * * *" # every day at 05:17 UTC
-  workflow_dispatch:
+Full stack developer from Belgium. I build web and desktop apps, mostly with Laravel, React and TypeScript, and host them on my own server.
 
-permissions:
-  contents: write
+**Open to full stack roles.** The quickest way to reach me is by email.
 
-jobs:
-  update:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
+[Email](mailto:YOUR-EMAIL) · [LinkedIn](https://www.linkedin.com/in/mauro-de-cleen) · [decleen.be](https://decleen.be)
 
-      # Totals only: no repository names or links end up in the README.
-      - name: Update recent activity
-        uses: actions/github-script@v8
-        with:
-          github-token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
-          script: |
-            const fs = require("fs");
-            const to = new Date();
-            const from = new Date(to.getTime() - 29 * 24 * 60 * 60 * 1000);
-            const { user } = await github.graphql(
-              `query ($login: String!, $from: DateTime!, $to: DateTime!) {
-                user(login: $login) {
-                  contributionsCollection(from: $from, to: $to) {
-                    contributionCalendar {
-                      totalContributions
-                      weeks { contributionDays { date contributionCount } }
-                    }
-                  }
-                }
-              }`,
-              { login: context.repo.owner, from: from.toISOString(), to: to.toISOString() }
-            );
-            const calendar = user.contributionsCollection.contributionCalendar;
-            const active = calendar.weeks
-              .flatMap((week) => week.contributionDays)
-              .filter((day) => day.contributionCount > 0);
-            const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
-            let text = "";
-            if (active.length > 0) {
-              const last = new Date(active[active.length - 1].date).toLocaleDateString("en-GB", {
-                day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
-              });
-              text =
-                `**Last 30 days:** ${plural(calendar.totalContributions, "contribution")} ` +
-                `on ${plural(active.length, "day")}, most recently on ${last}.\n`;
-            }
-            const readme = fs.readFileSync("README.md", "utf8");
-            const section = /(<!--START:activity-->\n)[\s\S]*?(<!--END:activity-->)/;
-            if (!section.test(readme)) throw new Error("Activity markers not found in README.md");
-            const body = text ? `\n${text}\n` : "";
-            fs.writeFileSync("README.md", readme.replace(section, (_, start, end) => start + body + end));
+## Tech stack
 
-      - name: Statistics card
-        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&bg_color=ffffff&title_color=1f2328&text_color=59636e&icon_color=0969da&border_color=d1d9e0
-          path: profile/stats.svg
-          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+**Frontend**
 
-      - name: Languages card
-        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&bg_color=ffffff&title_color=1f2328&text_color=59636e&border_color=d1d9e0
-          path: profile/top-langs.svg
-          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+![React](https://img.shields.io/badge/React-f6f8fa?style=flat-square&logo=react&logoColor=149ECA)
+![TypeScript](https://img.shields.io/badge/TypeScript-f6f8fa?style=flat-square&logo=typescript&logoColor=3178C6)
+![Inertia](https://img.shields.io/badge/Inertia-f6f8fa?style=flat-square&logo=inertia&logoColor=9553E9)
 
-      - name: Commit changes
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md profile
-          git diff --cached --quiet && exit 0
-          git commit -m "Update profile"
-          git push
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-f6f8fa?style=flat-square&logo=php&logoColor=777BB4)
+![Laravel](https://img.shields.io/badge/Laravel-f6f8fa?style=flat-square&logo=laravel&logoColor=FF2D20)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-f6f8fa?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Python](https://img.shields.io/badge/Python-f6f8fa?style=flat-square&logo=python&logoColor=3776AB)
+
+**Desktop**
+
+![Electron](https://img.shields.io/badge/Electron-f6f8fa?style=flat-square&logo=electron&logoColor=47848F)
+![PySide6](https://img.shields.io/badge/PySide6-f6f8fa?style=flat-square&logo=qt&logoColor=41CD52)
+
+**Hosting and tooling**
+
+![Docker](https://img.shields.io/badge/Docker-f6f8fa?style=flat-square&logo=docker&logoColor=2496ED)
+![Coolify](https://img.shields.io/badge/Coolify-f6f8fa?style=flat-square&logo=coolify&logoColor=6B16ED)
+![Hetzner](https://img.shields.io/badge/Hetzner-f6f8fa?style=flat-square&logo=hetzner&logoColor=D50C2D)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-f6f8fa?style=flat-square&logo=cloudflare&logoColor=F38020)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-f6f8fa?style=flat-square&logo=githubactions&logoColor=2088FF)
+
+## On GitHub
+
+<img src="./profile/stats.svg" alt="GitHub statistics" height="165"> <img src="./profile/top-langs.svg" alt="Most used languages" height="165">
+
+<!--START:activity-->
+<!--END:activity-->

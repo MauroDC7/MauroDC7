@@ -1,42 +1,33 @@
-# Mauro De Cleen
+<img width="100%" src="./profile/header.svg" alt="Mauro De Cleen, full stack developer from Belgium" />
 
-Full stack developer from Belgium. I build web and desktop apps, mostly with Laravel, React and TypeScript, and host them on my own server.
+<div align="center">
 
-**Open to full stack roles.** The quickest way to reach me is by email.
+<img width="620" src="./profile/typing.svg" alt="Laravel, React, Vue and Next.js. From Figma file to live server. Web apps and desktop apps. Open to full stack roles" />
 
-[Email](mailto:YOUR-EMAIL) · [LinkedIn](https://www.linkedin.com/in/mauro-de-cleen) · [decleen.be](https://decleen.be)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B2A6F?style=for-the-badge)](https://www.linkedin.com/in/mauro-de-cleen)
 
-## Tech stack
+</div>
 
-**Frontend**
+### 🌊 What I work with
 
-![React](https://img.shields.io/badge/React-f6f8fa?style=flat-square&logo=react&logoColor=149ECA)
-![TypeScript](https://img.shields.io/badge/TypeScript-f6f8fa?style=flat-square&logo=typescript&logoColor=3178C6)
-![Inertia](https://img.shields.io/badge/Inertia-f6f8fa?style=flat-square&logo=inertia&logoColor=9553E9)
+<img width="100%" src="./profile/toolbox.svg" alt="Tech stack: HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Tailwind, PHP, Laravel, Python, PostgreSQL, SQLite, Docker, Hetzner, Cloudflare, Figma, Framer, Photoshop, Illustrator, After Effects, Premiere Pro, Git, GitHub" />
 
-**Backend**
+### 🐍 Contributions, eaten daily
 
-![PHP](https://img.shields.io/badge/PHP-f6f8fa?style=flat-square&logo=php&logoColor=777BB4)
-![Laravel](https://img.shields.io/badge/Laravel-f6f8fa?style=flat-square&logo=laravel&logoColor=FF2D20)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-f6f8fa?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Python](https://img.shields.io/badge/Python-f6f8fa?style=flat-square&logo=python&logoColor=3776AB)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img width="100%" src="./profile/snake.svg" alt="A snake eating its way through my GitHub contributions" />
+</picture>
 
-**Desktop**
+### 📈 By the numbers
 
-![Electron](https://img.shields.io/badge/Electron-f6f8fa?style=flat-square&logo=electron&logoColor=47848F)
-![PySide6](https://img.shields.io/badge/PySide6-f6f8fa?style=flat-square&logo=qt&logoColor=41CD52)
+<div align="center">
 
-**Hosting and tooling**
-
-![Docker](https://img.shields.io/badge/Docker-f6f8fa?style=flat-square&logo=docker&logoColor=2496ED)
-![Coolify](https://img.shields.io/badge/Coolify-f6f8fa?style=flat-square&logo=coolify&logoColor=6B16ED)
-![Hetzner](https://img.shields.io/badge/Hetzner-f6f8fa?style=flat-square&logo=hetzner&logoColor=D50C2D)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-f6f8fa?style=flat-square&logo=cloudflare&logoColor=F38020)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-f6f8fa?style=flat-square&logo=githubactions&logoColor=2088FF)
-
-## On GitHub
-
-<img src="./profile/stats.svg" alt="GitHub statistics" height="165"> <img src="./profile/top-langs.svg" alt="Most used languages" height="165">
+<img src="./profile/stats.svg" alt="GitHub statistics" height="165" /> <img src="./profile/top-langs.svg" alt="Most used languages" height="165" />
 
 <!--START:activity-->
 <!--END:activity-->
+
+</div>
+
+<img width="100%" src="./profile/footer.svg" alt="" />

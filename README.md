@@ -19,18 +19,4 @@
   <img width="100%" src="./profile/snake.svg" alt="A snake eating its way through my GitHub contributions" />
 </picture>
 
-### 📈 By the numbers
-
-<div align="center">
-
-<img src="./profile/stats.svg" alt="GitHub statistics" height="165" /> <img src="./profile/top-langs.svg" alt="Most used languages" height="165" />
-
-<!--START:activity-->
-
-**Last 30 days:** 1178 contributions on 21 days, most recently on 31 December 2026.
-
-<!--END:activity-->
-
-</div>
-
 <img width="100%" src="./profile/footer.svg" alt="" />
